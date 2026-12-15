@@ -1,97 +1,36 @@
-# Hi 👋, I'm Mohan
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Mohan Verma. Full Stack Developer / AI &amp; Backend Systems / B.Tech @ IPEC.">
+</p>
 
-💻 Full Stack Web Developer  
-🚀 Passionate about building modern web applications  
-📍 India  
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Full Stack Developer building modern web &amp; AI tools. Shipping TypeScript apps, Python agents &amp; C++ systems. Pursuing B.Tech at Indraprastha Engineering College. Full-stack developer from Delhi, India, currently pursuing B.Tech at Indraprastha Engineering College. I build modern responsive interfaces with React, Next.js, and Tailwind CSS alongside reliable backends in Node.js, Python, and C++ - from AI automation agents to real-time CCTV analytics and systems tooling. Right now: improving backend &amp; AI agent systems while building full-stack projects.">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/mohan78888"><img src="assets/link-1.svg" width="32%" alt="GitHub @mohan78888"></a>
+  <a href="https://github.com/mohan78888/mohan-verma"><img src="assets/link-2.svg" width="32%" alt="Portfolio mohan-verma"></a>
+  <a href="mailto:mohanverma72378@gmail.com"><img src="assets/link-3.svg" width="32%" alt="Email mohanverma72378@gmail.com"></a>
+</p>
 
-## 🚀 About Me
-- 👨‍💻 I am a Full Stack Developer with strong frontend skills  
-- 🎯 I love creating responsive and modern UI designs  
-- 🌱 Currently improving backend & real-world project skills  
-- ⚡ Focused on building professional and scalable projects  
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
----
+<p align="center">
+  <a href="https://github.com/mohan78888/hotel_automation"><img src="assets/project-1.svg" width="49%" alt="hotel_automation: Autonomous AI hotel operations agent in Python enforcing rules, SLAs &amp; live event handling."></a>
+  <a href="https://github.com/mohan78888/Neta-Rto-camera-system"><img src="assets/project-2.svg" width="49%" alt="Neta-Rto-camera-system: Netra CCTV AI surveillance &amp; command center with Next.js, Express, Prisma &amp; Socket.io."></a>
+  <a href="https://github.com/mohan78888/Deep-Packet-Inspection"><img src="assets/project-3.svg" width="49%" alt="Deep-Packet-Inspection: Deep Packet Inspection (DPI) engine for analyzing network packet flows in C++."></a>
+  <a href="https://github.com/mohan78888/Advanced-Mini-Database-System"><img src="assets/project-4.svg" width="49%" alt="Advanced-Mini-Database-System: Console mini database with CRUD operations, STL map indexing &amp; file persistence."></a>
+</p>
 
-## 🛠️ Skills
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, js, cpp, react, nextjs, nodejs, express, tailwind, postgres, mysql, git">
+</p>
 
-### 🎨 Frontend Development
-![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge)
-![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-purple?style=for-the-badge)
-![Tailwind](https://img.shields.io/badge/Tailwind-blue?style=for-the-badge)
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="mohan78888's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-- HTML, CSS, JavaScript  
-- Bootstrap, Tailwind CSS  
-- Responsive Design  
-- Figma to HTML  
-
----
-
-### ⚙️ Frontend Frameworks
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge)
-![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge)
-
-- React.js  
-- Next.js  
-
----
-
-### 🗄️ Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge)
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge)
-
-- Node.js  
-- Express.js  
-- REST APIs  
-
----
-
-### 🗃️ Databases
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge)
-
-- MySQL  
-- PostgreSQL  
-
----
-
-### 🔧 Tools & Technologies
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge)
-![Figma](https://img.shields.io/badge/Figma-purple?style=for-the-badge)
-![Firebase](https://img.shields.io/badge/Firebase-yellow?style=for-the-badge)
-
-- Git & GitHub  
-- Figma (UI/UX Design)  
-- Firebase / Clerk (Auth & Storage)  
-- Project Structure Planning  
-
----
-
-## 📊 GitHub Stats
-![Mohan's GitHub stats](https://github-readme-stats.vercel.app/api?username=mohan78888&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mohan78888&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 Streak Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=mohan78888&theme=tokyonight)
-
----
-
-## 📌 Projects
-🚧 Projects will be added soon... Stay tuned!
-
----
-
-## 📫 Contact Me
-- 📧 Email: mohanverma72378@gmail.com  
-
----
-
-## ⚡ Fun Fact
-I love building modern UI and turning ideas into real projects 🚀
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of mohan78888's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

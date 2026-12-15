@@ -1,0 +1,82 @@
+{
+  "username": "mohan78888",
+  "name": "Mohan Verma",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Full Stack Developer",
+    "AI & Backend Systems",
+    "B.Tech @ IPEC"
+  ],
+  "chips": [
+    "@mohan78888",
+    "Delhi, India"
+  ],
+  "headlines": [
+    "Full Stack Developer building modern web & AI tools.",
+    "Shipping TypeScript apps, Python agents & C++ systems.",
+    "Pursuing B.Tech at Indraprastha Engineering College."
+  ],
+  "about": "Full-stack developer from Delhi, India, currently pursuing B.Tech at Indraprastha Engineering College. I build modern responsive interfaces with React, Next.js, and Tailwind CSS alongside reliable backends in Node.js, Python, and C++ - from AI automation agents to real-time CCTV analytics and systems tooling.",
+  "now": "improving backend & AI agent systems while building full-stack projects.",
+  "links": [
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@mohan78888",
+      "url": "https://github.com/mohan78888"
+    },
+    {
+      "kind": "website",
+      "label": "Portfolio",
+      "handle": "mohan-verma",
+      "url": "https://github.com/mohan78888/mohan-verma"
+    },
+    {
+      "kind": "email",
+      "label": "Email",
+      "handle": "mohanverma72378@gmail.com",
+      "url": "mailto:mohanverma72378@gmail.com"
+    }
+  ],
+  "work_subtitle": "projects across web, AI & systems",
+  "projects": [
+    {
+      "repo": "hotel_automation",
+      "description": "Autonomous AI hotel operations agent in Python enforcing rules, SLAs & live event handling.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Neta-Rto-camera-system",
+      "description": "Netra CCTV AI surveillance & command center with Next.js, Express, Prisma & Socket.io.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Deep-Packet-Inspection",
+      "description": "Deep Packet Inspection (DPI) engine for analyzing network packet flows in C++.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    },
+    {
+      "repo": "Advanced-Mini-Database-System",
+      "description": "Console mini database with CRUD operations, STL map indexing & file persistence.",
+      "language": "C++",
+      "language_color": "#f34b7d"
+    }
+  ],
+  "tools": [
+    "py",
+    "ts",
+    "js",
+    "cpp",
+    "react",
+    "nextjs",
+    "nodejs",
+    "express",
+    "tailwind",
+    "postgres",
+    "mysql",
+    "git"
+  ]
+}
